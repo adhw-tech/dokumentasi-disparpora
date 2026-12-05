@@ -12,7 +12,7 @@ jobs:
 
       - name: Download project ZIP
         run: |
-          curl -L -o dokumentasi.zip "https://muse.ai/files/1451609868034060/1631579584936140/xkxdlyh8mynd7qsm1xekb7rs/dokumentasi-app-proyek-v2-2-kolase.zip"
+          curl -L -o dokumentasi.zip "https://muse.ai/files/1451609868034060/2500041810483086/j8bm3tel85nlqdp29zye6g7v/dokumentasi-app-proyek-v2-2-kolase.zip"
           unzip -q dokumentasi.zip
           ls dokumentasi-app-proyek
 
